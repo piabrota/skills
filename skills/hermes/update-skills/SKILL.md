@@ -102,15 +102,11 @@ Use this when the owner says "export the skills now" and wants a reference in th
 
 ## Check before the push
 
-Python is not on the PATH. Use the one from nixpkgs, with a cache folder that the sandbox can write.
-
-```
-export XDG_CACHE_HOME=/var/lib/hermes/.hermes/cache/scratch/nixcache
-(cd scripts && nix run nixpkgs#python3 -- check.py)
-nix run nixpkgs#python3 -- skills/dev-flow/agentskills-checker/scripts/agentskills_check.py skills/<category>
-```
+Python is not on the PATH. The checker script is stdlib-only, so run it in the `execute_code` kernel's Python instead of fetching one: `import runpy, sys; sys.argv=['agentskills_check.py','skills']; runpy.run_path('skills/dev-flow/agentskills-checker/scripts/agentskills_check.py', run_name='__main__')`. Use nixpkgs Python (`export XDG_CACHE_HOME=/var/lib/hermes/.hermes/cache/scratch/nixcache; nix run nixpkgs#python3 -- <script>`) for the repository's own `check.py`.
 
 Both must exit 0. Warnings for files copied as is are allowed. Report every warning to the owner.
+
+When `export-skills.sh` fails with "the checks of the repository fail" and its summary counts errors (for example "1 errors") but prints no ERROR line, do not hunt through its output. Run the checker directly, as above, on the clone's tree. If that tree passes, the failing entry is in a skill that the export step itself adds or changes — find it there, never by loosening the check.
 
 Then check these by hand:
 
@@ -141,4 +137,5 @@ Give the pull request URL, the checks with their results, each warning, and what
 - The export carries every pending change, not only the skill you made. Name the other skills in the pull request, and tell the owner to read them.
 - Edits in `skills/hermes/` by hand are lost when the export runs again. Change the source skill in `~/.hermes/skills/`.
 - A dry run changes only the local clone. It pushes nothing and calls no `gh` command.
+- When you change one text across many files (a version number, a removed name), script the edits as (path, old, new) pairs with an assertion that each old string occurs exactly once. A count of 0 means your assumed line wrapping is wrong: read the exact region and re-match. Never loosen a match to force a pass. After the batch, grep for all residue: old version strings, the removed name, and stale prose about it (alt text, comments, JSON service lists).
 - The export needs the GitHub App token file. Without it the script waits and prints one line.
