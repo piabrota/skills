@@ -26,4 +26,5 @@ Check the licence of the source before you reuse a skill.
 | `pirsig-video-indexer` | Added by nix-os (skills) | not stated | not stated |
 | `rbi` | Added by nix-os (skills) | MPL-2.0 | piabrota |
 | `site-pins` | Added by nix-os (skills) | MPL-2.0 | piabrota |
+| `skills-export-fix` | Made by Hermes on this box | MPL-2.0 | piabrota |
 | `update-skills` | Made by Hermes on this box | MPL-2.0 | piabrota |
