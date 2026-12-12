@@ -69,6 +69,7 @@ humanizer-pt-br: pt-br writing
 marola-site-pr-workflow: hermes-skill
 omp-long-tasks: hermes-skill
 cron-delivery-pitfalls: hermes-skill
+gha-pipeline-triage: hermes-skill
 hermes-box-diagnosis: hermes-skill
 openrig-docs: hermes-skill
 skills-export-fix: hermes-skill
