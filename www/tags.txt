@@ -67,15 +67,10 @@ humanizer: english writing
 humanizar: pt-br writing
 humanizer-pt-br: pt-br writing
 marola-site-pr-workflow: hermes-skill
-omp-long-tasks: hermes-skill
 cron-delivery-pitfalls: hermes-skill
 gha-pipeline-triage: hermes-skill
-hermes-box-diagnosis: hermes-skill
 openrig-docs: hermes-skill
 skills-export-fix: hermes-skill
-hermes-plugin-inspection: hermes-skill
-nixpkgs-tool-research: hermes-skill
-md-to-pdf-closed-source: hermes-skill
 piabrota-owner-workflows: hermes-skill
 update-skills: hermes-skill
 hermes-manim: hermes-skill

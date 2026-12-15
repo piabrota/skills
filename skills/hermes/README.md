@@ -10,16 +10,11 @@ Check the licence of the source before you reuse a skill.
 |---|---|---|---|
 | `cron-delivery-pitfalls` | Made by Hermes on this box | MPL-2.0 | piabrota-hermes |
 | `gha-pipeline-triage` | Made by Hermes on this box | MPL-2.0 | piabrota |
-| `hermes-box-diagnosis` | Made by Hermes on this box | not stated | not stated |
 | `hermes-manim` | Added by nix-os (skills) | MPL-2.0 | piabrota |
 | `hermes-omp` | Added by nix-os (skills) | MPL-2.0 | piabrota |
-| `hermes-plugin-inspection` | Made by Hermes on this box | MPL-2.0 | piabrota |
 | `hermes-rig` | Added by nix-os (skills) | MPL-2.0 | piabrota |
 | `kvm4-health` | Added by nix-os (skills) | MPL-2.0 | piabrota |
 | `marola-site-pr-workflow` | Made by Hermes on this box | not stated | not stated |
-| `md-to-pdf-closed-source` | Made by Hermes on this box | not stated | not stated |
-| `nixpkgs-tool-research` | Made by Hermes on this box | not stated | not stated |
-| `omp-long-tasks` | Made by Hermes on this box | not stated | not stated |
 | `openrig-docs` | Made by Hermes on this box | MPL-2.0 | piabrota-hermes |
 | `piabrota-owner-workflows` | Made by Hermes on this box | not stated | not stated |
 | `pirsig-smart-notes` | Added by nix-os (skills) | not stated | not stated |
