@@ -19,6 +19,7 @@ Check the licence of the source before you reuse a skill.
 | `piabrota-owner-workflows` | Made by Hermes on this box | not stated | not stated |
 | `pirsig-smart-notes` | Added by nix-os (skills) | not stated | not stated |
 | `pirsig-video-indexer` | Added by nix-os (skills) | not stated | not stated |
+| `pr-stacks` | Made by Hermes on this box | MPL-2.0 | piabrota |
 | `rbi` | Added by nix-os (skills) | MPL-2.0 | piabrota |
 | `site-pins` | Added by nix-os (skills) | MPL-2.0 | piabrota |
 | `skills-export-fix` | Made by Hermes on this box | MPL-2.0 | piabrota |

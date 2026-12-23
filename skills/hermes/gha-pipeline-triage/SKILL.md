@@ -40,7 +40,10 @@ gh run list -R OWNER/REPO --status queued --status in_progress
    App install that would let you do it yourself. For the marola-site CEMADEN commands, see
    `references/marola-alerts-replay.md`.
 3. **Run created, jobs stay queued or waiting.** The matching self-hosted runner label has no
-   online runner. Listing runners needs admin (App token gets 403) — the owner reads
+   online runner. First rule the label in: read the last good run's jobs
+   (`gh api repos/OWNER/REPO/actions/runs/<id>/jobs --jq '.jobs[] | "\(.runner_name) \(.labels | join(","))"'`)
+   — if it ran on a GitHub-hosted runner, dead self-hosted runners cannot explain the stall.
+   Listing runners needs admin (App token gets 403) — the owner reads
    `<org>/settings/actions/runners`.
 
 Before blaming the updater, check the upstream published at all: fetch the source's index page or
