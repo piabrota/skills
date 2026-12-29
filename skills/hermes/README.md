@@ -8,7 +8,6 @@ Check the licence of the source before you reuse a skill.
 
 | Skill | Origin | Licence | Author |
 |---|---|---|---|
-| `cron-delivery-pitfalls` | Made by Hermes on this box | MPL-2.0 | piabrota-hermes |
 | `gha-pipeline-triage` | Made by Hermes on this box | MPL-2.0 | piabrota |
 | `hermes-manim` | Added by nix-os (skills) | MPL-2.0 | piabrota |
 | `hermes-omp` | Added by nix-os (skills) | MPL-2.0 | piabrota |
